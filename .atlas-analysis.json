@@ -1,0 +1,147 @@
+{
+  "projectType": "ai-ml",
+  "projectName": "Unmute",
+  "projectDescription": "Make text LLMs listen and speak using Kyutai's speech-to-text and text-to-speech models",
+  "theme": "palm",
+  "primaryColor": "#6366F1",
+  "lightColor": "#818CF8",
+  "darkColor": "#4F46E5",
+  "navigation": {
+    "tabs": [
+      {
+        "tab": "Documentation",
+        "groups": [
+          {
+            "group": "Get Started",
+            "pages": [
+              "introduction",
+              "quickstart",
+              "requirements"
+            ]
+          },
+          {
+            "group": "Deployment",
+            "pages": [
+              "deployment/docker-compose",
+              "deployment/dockerless",
+              "deployment/docker-swarm",
+              "deployment/remote-access",
+              "deployment/https"
+            ]
+          },
+          {
+            "group": "Configuration",
+            "pages": [
+              "configuration/huggingface-setup",
+              "configuration/gpu-setup",
+              "configuration/environment-variables"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "Architecture",
+        "groups": [
+          {
+            "group": "System Design",
+            "pages": [
+              "architecture/overview",
+              "architecture/components",
+              "architecture/data-flow"
+            ]
+          },
+          {
+            "group": "Core Components",
+            "pages": [
+              "architecture/speech-to-text",
+              "architecture/text-to-speech",
+              "architecture/llm-integration",
+              "architecture/backend",
+              "architecture/frontend"
+            ]
+          },
+          {
+            "group": "Protocols",
+            "pages": [
+              "architecture/websocket-protocol",
+              "architecture/webrtc"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "Guides",
+        "groups": [
+          {
+            "group": "Customization",
+            "pages": [
+              "guides/voices-and-characters",
+              "guides/external-llm",
+              "guides/custom-frontend",
+              "guides/tool-calling"
+            ]
+          },
+          {
+            "group": "Advanced",
+            "pages": [
+              "guides/multi-gpu",
+              "guides/performance-tuning",
+              "guides/monitoring",
+              "guides/debugging"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "API Reference",
+        "groups": [
+          {
+            "group": "WebSocket API",
+            "pages": [
+              "api/websocket-overview",
+              "api/client-events",
+              "api/server-events",
+              "api/session-management"
+            ]
+          },
+          {
+            "group": "Python API",
+            "pages": [
+              "api/python/unmute-handler",
+              "api/python/speech-to-text",
+              "api/python/text-to-speech",
+              "api/python/llm-utils"
+            ]
+          },
+          {
+            "group": "REST API",
+            "pages": [
+              "api/rest/health",
+              "api/rest/voice-cloning"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "keyFeatures": [
+    "Low-latency speech-to-text using Kyutai STT models",
+    "Real-time text-to-speech with Kyutai TTS 1.6B",
+    "Integration with any OpenAI-compatible LLM",
+    "WebSocket-based real-time communication",
+    "Voice cloning and custom character voices",
+    "Multi-GPU deployment support",
+    "Docker Compose and Docker Swarm deployment options",
+    "Web-based frontend with WebRTC audio streaming"
+  ],
+  "publicApiSurface": [
+    "WebSocket /ws endpoint for real-time conversations",
+    "POST /v1/voice-cloning for custom voice creation",
+    "GET /health for service health checks",
+    "unmute.unmute_handler.UnmuteHandler",
+    "unmute.stt.speech_to_text.SpeechToText",
+    "unmute.tts.text_to_speech.TextToSpeech",
+    "unmute.llm.chatbot.Chatbot",
+    "unmute.llm.llm_utils.stream_chat_completion"
+  ]
+}
