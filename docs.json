@@ -122,7 +122,9 @@
               "api/python/unmute-handler",
               "api/python/speech-to-text",
               "api/python/text-to-speech",
-              "api/python/llm-utils"
+              "api/python/llm-utils",
+              "api/python/chatbot",
+              "api/python/utilities"
             ]
           },
           {

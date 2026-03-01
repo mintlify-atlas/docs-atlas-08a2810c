@@ -7,12 +7,12 @@ Unmute uses models from Hugging Face Hub, including the default LLM and the spee
 
 ## Why You Need a Token
 
-By default, Unmute uses [Mistral Small 3.2 24B](https://huggingface.co/mistralai/Mistral-Small-3.2-24B-Instruct-2506) as the LLM. This model is freely available but is gated, meaning you need to:
+The default `docker-compose.yml` configuration uses [Llama 3.2 1B Instruct](https://huggingface.co/meta-llama/Llama-3.2-1B-Instruct) as the LLM, which requires only 16GB of GPU memory. This model is freely available but is gated, meaning you need to:
 
 1. Accept the model's usage conditions
 2. Authenticate with a Hugging Face token
 
-Alternative models like [Gemma 3 12B](https://huggingface.co/google/gemma-3-12b-it) and [Llama 3.2 1B](https://huggingface.co/meta-llama/Llama-3.2-1B-Instruct) also have similar requirements.
+Alternative models like [Mistral Small 3.2 24B](https://huggingface.co/mistralai/Mistral-Small-3.2-24B-Instruct-2506) (~24GB VRAM) and [Gemma 3 12B](https://huggingface.co/google/gemma-3-12b-it) also have similar requirements.
 
 ## Setup Steps
 
@@ -24,9 +24,9 @@ Alternative models like [Gemma 3 12B](https://huggingface.co/google/gemma-3-12b-
   <Step title="Accept Model Conditions">
     Visit the model page and accept the usage conditions:
     
-    - [Mistral Small 3.2 24B](https://huggingface.co/mistralai/Mistral-Small-3.2-24B-Instruct-2506) (default)
+    - [Llama 3.2 1B Instruct](https://huggingface.co/meta-llama/Llama-3.2-1B-Instruct) (default in docker-compose.yml)
+    - Or [Mistral Small 3.2 24B](https://huggingface.co/mistralai/Mistral-Small-3.2-24B-Instruct-2506) (alternative, better quality)
     - Or [Gemma 3 12B](https://huggingface.co/google/gemma-3-12b-it) (alternative)
-    - Or [Llama 3.2 1B](https://huggingface.co/meta-llama/Llama-3.2-1B-Instruct) (used in docker-compose.yml)
   </Step>
 
   <Step title="Create an Access Token">
